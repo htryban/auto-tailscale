@@ -1,0 +1,6 @@
+{
+  "version": "v1.1",
+  "versionCode": 2,
+  "zipUrl": "https://github.com/htryban/auto-tailscale/releases/download/v1.1/auto-tailscale-v1.1.zip",
+  "changelog": "https://raw.githubusercontent.com/htryban/auto-tailscale/main/changelog.md"
+}
