@@ -1,3 +1,5 @@
+<img src="docs/icon.png" width="128" alt="Auto-Tailscale icon">
+
 # Auto-Tailscale
 
 A small Magisk / KernelSU / KernelSU-Next module that turns Tailscale on when you open the [Frigate](https://frigate.video) web app, or the [Immich](https://immich.app) app while you're away from home Wi-Fi, and turns it off again shortly after you leave.
@@ -71,8 +73,8 @@ Auto-Tailscale is free software: you can redistribute it and/or modify it under 
 must share its full source under the same license. Versions before this license change (commit
 `079e4de` and earlier) were released under the MIT License.
 
-### Name
+### Name and icon
 
-The license covers the code, not the Auto-Tailscale name. Use it only to refer to this module or
-in unmodified builds of it. If you publish a modified version, give it a different name and module
-ID so it isn't mistaken for this module.
+The license covers the code, not the Auto-Tailscale name or its icon. Use them only to refer to
+this module or in unmodified builds of it. If you publish a modified version, give it a different
+name, icon and module ID so it isn't mistaken for this module.

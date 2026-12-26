@@ -1,7 +1,8 @@
 id=auto-tailscale
 name=Auto-Tailscale
-version=v1.2
-versionCode=3
+version=v1.3
+versionCode=4
 author=trydent
 description=Connects Tailscale when Frigate opens, or Immich opens away from home Wi-Fi, and disconnects it shortly after you leave.
 updateJson=https://raw.githubusercontent.com/htryban/auto-tailscale/main/update.json
+actionIcon=icon.png
